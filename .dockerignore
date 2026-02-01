@@ -1,0 +1,64 @@
+# Git
+.git
+.gitignore
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+*.pyc
+__pycache__
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.tox/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Documentation (keep README)
+*.md
+!README.md
+
+# Docker files (don't need to copy into image)
+Dockerfile*
+docker-compose*.yml
+
+# Tests (optional: remove if you want tests in image)
+tests/
+
+# Database files
+*.db
+*.sqlite
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
